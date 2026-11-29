@@ -84,3 +84,4 @@ Links kept without a note of their own:
 - [How to contribute to a project you have no idea about](https://grifel.dev/how-to-contribute-without-knowledge)
 - [Product vs project](https://friendshipcastle.zip/blog/product-vs-project) — the distinction decides who can actually use what you built
 - [How to develop an innovation culture](https://blog.logrocket.com/product-management/developing-an-innovation-culture/)
+- [Layoffs & Hires](https://layoffsandhires.com/) — live tracker of open roles (read daily from company career pages) and layoffs (each linked to its news source)
