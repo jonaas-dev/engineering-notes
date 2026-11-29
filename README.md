@@ -40,7 +40,7 @@ If you only read five:
 
 | Section | What's inside | |
 | --- | --- | --- |
-| [Leadership](leadership/) | Quality economics, feedback, hiring, agile in practice | 8 notes |
+| [Leadership](leadership/) | Quality economics, feedback, hiring, agile in practice | 9 notes |
 | [Career](career/) | Growing as an engineer, seniority, promotion, sustainable work | 25 notes |
 | [Quality](quality/) | Clean Code, SOLID, testing, code review, logging | 11 notes |
 | [Backend](backend/) | API design, databases, microservices | 8 notes |
