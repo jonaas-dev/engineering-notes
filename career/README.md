@@ -30,6 +30,9 @@ Notes whose body is not in English are marked `[ES]` / `[CA]`.
   following the tutorial is not enough; go to the official documentation.
 - [4 habilidades que impulsarán tu carrera](4-habilidades-que-impulsaran-tu-carrera.md) `[CA]` —
   very readable code, a systematic post-mortem habit, and being able to justify a decision.
+- [How to Become the Best Engineer at Your Company](how-to-become-the-best-engineer-at-your-company.md) —
+  navigating a new company: social capital, early shipping cadence, system mapping, and
+  balancing ambition against burnout.
 
 ## Working on real systems
 
