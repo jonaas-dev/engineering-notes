@@ -26,6 +26,9 @@ quality, how feedback actually lands, who you hire, and what agile turned into o
 - [People Want Products, Not Projects](people-want-products-not-projects.md) `[CA]` —
   the confusion between delivering features and solving user problems, and why the
   incentive model decides which one you get.
+- [Software Factories and Deterministic Automation](software-factories.md) —
+  moving from ad-hoc prompting to repeatable SDLC pipelines: typed building blocks,
+  anti-corruption layers, blackbox testing as trust anchor, and outcome-driven teams.
 
 ## Further reading
 
